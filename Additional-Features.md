@@ -18,7 +18,7 @@ activitySettings
   });
 ```
 
-В библиотеке уже реализованы NavigationDrawer со стандартной разметкой и пользовательской. Описание [Тут](https://github.com/sequenia/FragmentNavigation/wiki/NavigationDrawer).
+В библиотеке уже реализованы NavigationDrawer со стандартной разметкой и пользовательской. Описание [тут](https://github.com/sequenia/FragmentNavigation/wiki/NavigationDrawer).
 
 ### Собственный TextView для заголовка тулбара
 ```
