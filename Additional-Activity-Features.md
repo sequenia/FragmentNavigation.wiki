@@ -36,6 +36,7 @@ activitySettings.setScreenChangeListener(new ScreenChangeListener() {
     @Override
     public void onScreenChanged(NavigationFragment currentFragment) {
         // Видимость тулбара в зависимости от секции меню
+        View appBarLayout = findViewById(R.id.app_bar);
         switch (currentFragment.getScreenId()) {
             case SCREEN_MENU_WITHOUT_TOOLBAR:
                 appBarLayout.setVisibility(View.GONE);
